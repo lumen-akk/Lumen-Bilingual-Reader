@@ -1,0 +1,12 @@
+离线词条匹配数据 · CC-CEDICT
+
+terms.sqlite3 由 CC-CEDICT 社区维护的中英词典派生。原数据由 MDBG 发布，收录自 CEDICT（Copyright © 1997, 1998 Paul Andrew Denisowski）的材料。
+CC-CEDICT 的贡献者、MDBG 和上述作者是原词典的贡献者或发布者。他们与本阅读器没有隶属关系。
+
+数据来源 https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+下载 https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.zip
+使用的源文件 cedict_ts.u8，发布于 2026-11-19 02:40:02 UTC，原有 125,446 条记录。
+
+变更说明：此索引选取简、繁体中文词目和短英文释义，省略读音、使用说明和较长的释义，统一部分英文拼写形式，并建立可双向检索的 SQLite 索引。阅读器只在已打开的本地页面中查找已有对应文本。
+
+原词典及派生索引 terms.sqlite3 依 Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）提供。署名、链接并注明修改后，可以按相同许可分享和改编。完整许可条款见 https://creativecommons.org/licenses/by-sa/4.0/legalcode 。
