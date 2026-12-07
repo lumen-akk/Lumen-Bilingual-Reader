@@ -142,7 +142,7 @@ py -3 -m venv .venv
 
 ## 许可证与第三方内容
 
-本项目的**自有源码**使用 [MIT 许可证](LICENSE)，Copyright © 2026 Lumen（路明）。此许可不覆盖词库数据和第三方依赖：
+本项目的**自有源码**使用 [MIT 许可证](LICENSE)，Copyright © 2026 Lumen。此许可不覆盖词库数据和第三方依赖：
 
 - `lexical/terms.sqlite3` 是 CC-CEDICT 派生词库，继续按 **CC BY-SA 4.0** 提供；来源、署名和修改说明保留在 [lexical/NOTICE.txt](lexical/NOTICE.txt)。
 - PyMuPDF / MuPDF 采用 **AGPL 或 Artifex 商业许可**。自有代码的 MIT 授权不代替这些条件，也不代表与 PyMuPDF 组合后的产品可以不受其许可约束地分发。

@@ -1,0 +1,39 @@
+# Bundled interpreters and installed dependencies are not source releases.
+/runtime/
+.venv/
+venv/
+
+# Python-generated files and tool caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials; retain intentional example configuration.
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# User library and SQLite sidecars. The shipped lexical/terms.sqlite3 is source data.
+library.sqlite3
+library.sqlite3-wal
+library.sqlite3-shm
+library.sqlite3-journal
+
+# Runtime paper copies and generated outputs at the repository root.
+/papers/
+/temp/
+/tmp/
+/output/
+/outputs/
+/build/
+/dist/
+/logs/
+
+# Operating-system metadata.
+.DS_Store
+Thumbs.db
+Desktop.ini
